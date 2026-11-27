@@ -1,0 +1,12 @@
+{
+  "name": "pavuna-auto-med",
+  "version": "1.0.0",
+  "description": "Bot oficial da Pavuna",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
